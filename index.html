@@ -1,0 +1,4 @@
+<!doctype html>
+<title>Renderer crash</title>
+<button onclick="setTimeout(() => { const kept = []; for (;;) kept.push(new Array(1e6).fill(Math.random())); })">Run out of memory</button>
+<button>Ping</button>
